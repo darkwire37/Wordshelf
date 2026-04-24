@@ -1,19 +1,23 @@
 {
-    "id": "board-games",
-    "name": "ボードゲーム",
-    "description": "ボードゲームに関する情報を提供するサイトです。",
-    "tags": ["ボードゲーム", "ゲーム", "遊び"],
-    "author": "あなたの名前",
-    "version": "1.0.0",
-    "card_count": 5,
-    "deck_url": "https://raw.githubusercontent.com/darkwire37/Wordshelf/decks/board-games.json",
-    "rarity": 50,
-    "icon_url": "https://raw.githubusercontent.com/darkwire37/Wordshelf/icons/board-games.png",
-    "box_art_url": null,
-    "colors":{
+  "expansions": [
+    {
+      "id": "board-games",
+      "name": "ボードゲーム",
+      "description": "ボードゲームに関する情報を提供するサイトです。",
+      "tags": ["ボードゲーム", "ゲーム", "遊び"],
+      "author": "あなたの名前",
+      "version": "1.0.0",
+      "card_count": 5,
+      "deck_url": "https://raw.githubusercontent.com/darkwire37/Wordshelf/decks/board-games.json",
+      "rarity": 50,
+      "icon_url": "https://raw.githubusercontent.com/darkwire37/Wordshelf/icons/board-games.png",
+      "box_art_url": null,
+      "colors": {
         "primary": "#FF5733",
         "secondary": "#C70039",
         "background": "#900C3F",
         "text": "#FFFFFF"
+      }
     }
+  ]
 }
