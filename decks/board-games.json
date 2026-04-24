@@ -1,0 +1,35 @@
+{
+  "id": "board-games",
+  "cards": [
+    {
+      "id": "bg-001",
+      "front": "サイコロ",
+      "reading": "さいころ",
+      "back": "a die",
+      "example": "サイコロを振る。",
+      "exampleReading": "さいころをふる。",
+      "exampleTranslation": "To roll the dice.",
+      "tags": ["verb", "ichidan"]
+    },
+    {
+      "id": "bg-002",
+      "front": "手札",
+      "reading": "てさつ",
+      "back": "a hand of cards",
+      "example": "手札を出す。",
+      "exampleReading": "てさつをだす。",
+      "exampleTranslation": "To play a card from your hand.",
+      "tags": ["noun", "suru"]
+    },
+    {
+      "id": "bg-003",
+      "front": "山札",
+      "reading": "やまだ",
+      "back": "Deck",
+      "example": "山札を切る。",
+      "exampleReading": "やまだをきる。",
+      "exampleTranslation": "To draw a card from the top of the deck.",
+      "tags": ["noun", "suru"]
+    }
+  ]
+}
